@@ -13,8 +13,15 @@
     <!-- פס התקדמות גלילה ניאון -->
     <div id="scroll-progress"></div>
 
-    <!-- רקע רשת סייבר -->
+    <!-- רקע רשת סייבר משולבת סגול וטורקיז -->
     <div class="cyber-grid"></div>
+
+    <!-- תמונת קוד זזה בחלק העליון -->
+    <div class="floating-code-container">
+        <div class="floating-code">const stack = ['React', 'Java Spring', 'AI Prompts', 'Cloud'];</div>
+        <div class="floating-code">function optimize() { return performance * 100; }</div>
+        <div class="floating-code">System.out.println("VORTAX Architecture initialized...");</div>
+    </div>
 
     <!-- תפריט ניווט -->
     <header class="navbar">
@@ -60,10 +67,10 @@
             </div>
         </div>
 
-        <!-- תמונה מלאה ללא חיתוך עם הילת ניאון -->
+        <!-- לוגו ראשי מרחף בגודל מלא -->
         <div class="hero-visual">
             <div class="full-image-container">
-                <img src="images/meir.png" alt="Meir Kakon" class="meir-full-img">
+                <img src="images/logo.png" alt="VORTAX Elite Logo" class="main-floating-logo">
                 <div class="soft-glow"></div>
             </div>
         </div>
@@ -146,10 +153,10 @@
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="section dark-bg">
+    <!-- CONTACT SECTION - Netlify Form -->
+    <section id="contact" class="section dark-bg contact-glow">
         <h2 class="section-heading">צרו קשר לשיחת ייעוץ</h2>
-        <form class="professional-form" action="https://formspree.io/f/mrejgywo" method="POST">
+        <form class="professional-form custom-glass-form" name="vortax-contact" method="POST" data-netlify="true">
             <div class="input-row">
                 <input type="text" name="name" placeholder="שם מלא" required>
                 <input type="email" name="email" placeholder="דוא״ל לחזרה" required>
@@ -166,7 +173,7 @@
         <div class="terminal-footer">System.out.println("Status: Success");</div>
     </footer>
 
-    <!-- Script לתפריט מובייל וגלילה בלבד (ללא הופעה איטית) -->
+    <!-- Script לתפריט מובייל וגלילה בלבד -->
     <script>
         const menu = document.querySelector('#mobile-menu');
         const menuLinks = document.querySelector('.nav-menu');
